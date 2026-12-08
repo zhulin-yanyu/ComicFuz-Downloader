@@ -2,8 +2,8 @@
 <module type="PYTHON_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
-      <excludeFolder url="file://$MODULE_DIR$/Kirara2023年5月号" />
-      <excludeFolder url="file://$MODULE_DIR$/Max2023年6月号" />
+      <excludeFolder url="file://$MODULE_DIR$/Kirara２０２７年１月号" />
+      <excludeFolder url="file://$MODULE_DIR$/Max２０２７年１月号" />
       <excludeFolder url="file://$MODULE_DIR$/venv" />
     </content>
     <orderEntry type="inheritedJdk" />
