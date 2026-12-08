@@ -3,4 +3,3 @@ protobuf
 retrying
 rich
 pillow
-py7zr
